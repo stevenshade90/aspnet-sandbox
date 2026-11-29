@@ -55,7 +55,7 @@
   },
   {
     "ContainingType": "configuration_builder.Program\u002B\u003C\u003Ec",
-    "Method": "\u003CMain\u003Eb__0_5",
+    "Method": "\u003CMain\u003Eb__0_6",
     "RelativePath": "GetProfessionWithDi",
     "HttpMethod": "GET",
     "IsController": false,
@@ -66,6 +66,24 @@
         "Type": "System.String",
         "MediaTypes": [
           "text/plain"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "configuration_builder.Program\u002B\u003C\u003Ec",
+    "Method": "\u003CMain\u003Eb__0_5",
+    "RelativePath": "GetRandom",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "configuration_builder.RandomClass",
+        "MediaTypes": [
+          "application/json"
         ],
         "StatusCode": 200
       }

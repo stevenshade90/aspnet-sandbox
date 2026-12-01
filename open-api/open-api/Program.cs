@@ -53,7 +53,7 @@ namespace open_api
                         { "id", new[] { "Fruit with this id already exists." } }
                     }))
                 .WithTags("fruit")
-                .Produces<Fruit>()
+                .Produces<Fruit>(StatusCodes.Status201Created)
                 .ProducesValidationProblem();
 
             app.Run();

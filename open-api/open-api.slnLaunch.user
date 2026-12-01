@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "RunBoth",
+    "Projects": [
+      {
+        "Path": "open-api\\open-api.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "ConsoleClient\\ConsoleClient.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      }
+    ]
+  }
+]

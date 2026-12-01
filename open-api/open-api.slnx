@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="ConsoleClient/ConsoleClient.csproj" Id="4db180b8-ec17-44bc-807a-6ca6451ed7c2" />
   <Project Path="open-api/open-api.csproj" />
 </Solution>

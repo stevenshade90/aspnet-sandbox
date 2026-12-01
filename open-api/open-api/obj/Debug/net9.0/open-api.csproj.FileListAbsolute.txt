@@ -1,10 +1,3 @@
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\rpswa.dswa.cache.json
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.AssemblyInfoInputs.cache
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.AssemblyInfo.cs
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.csproj.CoreCompileInputs.cache
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.sourcelink.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\appsettings.Development.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\appsettings.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\open-api.staticwebassets.endpoints.json
@@ -18,7 +11,14 @@ C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Sw
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.csproj.AssemblyReference.cache
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.AssemblyInfoInputs.cache
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.AssemblyInfo.cs
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.csproj.CoreCompileInputs.cache
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\open-api.sourcelink.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\rjimswa.dswa.cache.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json

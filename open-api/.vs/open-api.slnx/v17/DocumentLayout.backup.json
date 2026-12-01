@@ -3,12 +3,30 @@
   "WorkspaceRootPath": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\consoleclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|solutionrelative:consoleclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\consoleclient\\consoleclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|solutionrelative:consoleclient\\consoleclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\consoleclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|solutionrelative:consoleclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\open-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\open-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger3Client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,16 +37,8 @@
       "RelativeMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|solutionrelative:consoleclient\\openapis\\swagger3.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -41,13 +51,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\consoleclient\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4DB180B8-EC17-44BC-807A-6CA6451ED7C2}|ConsoleClient\\ConsoleClient.csproj|solutionrelative:consoleclient\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\open-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{40F4F143-5F16-7D18-F829-1357A17B192B}|open-api\\open-api.csproj|solutionrelative:open-api\\open-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -57,7 +60,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -73,20 +76,115 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "swagger3Client.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger3Client.cs",
-              "RelativeDocumentMoniker": "ConsoleClient\\obj\\swagger3Client.cs",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger3Client.cs",
-              "RelativeToolTip": "ConsoleClient\\obj\\swagger3Client.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAA4wP4BAAAYAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Program.cs",
+              "RelativeDocumentMoniker": "open-api\\Program.cs",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Program.cs",
+              "RelativeToolTip": "open-api\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAywDYAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T20:08:50.406Z",
+              "WhenOpened": "2026-12-01T00:11:22.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleClient\\Program.cs",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\Program.cs",
+              "RelativeToolTip": "ConsoleClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T02:58:54.826Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPYAAAAAAAAAAIA3wAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-01T21:15:20.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "open-api.csproj",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\open-api.csproj",
+              "RelativeDocumentMoniker": "open-api\\open-api.csproj",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\open-api.csproj",
+              "RelativeToolTip": "open-api\\open-api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T00:20:04.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleClient.csproj",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\ConsoleClient.csproj",
+              "RelativeDocumentMoniker": "ConsoleClient\\ConsoleClient.csproj",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\ConsoleClient.csproj",
+              "RelativeToolTip": "ConsoleClient\\ConsoleClient.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T02:59:26.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.json",
+              "RelativeDocumentMoniker": "open-api\\appsettings.json",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.json",
+              "RelativeToolTip": "open-api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T04:57:17.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "open-api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "open-api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T03:50:37.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAMwKUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-01T00:20:36.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "swagger3.json",
               "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\OpenAPIs\\swagger3.json",
               "RelativeDocumentMoniker": "ConsoleClient\\OpenAPIs\\swagger3.json",
@@ -99,83 +197,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ConsoleClient.csproj",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\ConsoleClient.csproj",
-              "RelativeDocumentMoniker": "ConsoleClient\\ConsoleClient.csproj",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\ConsoleClient.csproj",
-              "RelativeToolTip": "ConsoleClient\\ConsoleClient.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-01T02:59:26.706Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\Program.cs",
-              "RelativeDocumentMoniker": "ConsoleClient\\Program.cs",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\Program.cs",
-              "RelativeToolTip": "ConsoleClient\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "swagger3Client.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger3Client.cs",
+              "RelativeDocumentMoniker": "ConsoleClient\\obj\\swagger3Client.cs",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger3Client.cs",
+              "RelativeToolTip": "ConsoleClient\\obj\\swagger3Client.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwP4BAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T02:58:54.826Z",
+              "WhenOpened": "2026-12-01T20:08:50.406Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "open-api.csproj",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\open-api.csproj",
-              "RelativeDocumentMoniker": "open-api\\open-api.csproj",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\open-api.csproj",
-              "RelativeToolTip": "open-api\\open-api.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-01T00:20:04.041Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Program.cs",
-              "RelativeDocumentMoniker": "open-api\\Program.cs",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Program.cs",
-              "RelativeToolTip": "open-api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T00:11:22.518Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.json",
-              "RelativeDocumentMoniker": "open-api\\appsettings.json",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.json",
-              "RelativeToolTip": "open-api\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T04:57:17.699Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "open-api\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Properties\\launchSettings.json",
-              "RelativeToolTip": "open-api\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T03:50:37.737Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\appsettings.Development.json",
               "RelativeDocumentMoniker": "open-api\\appsettings.Development.json",
@@ -183,23 +218,23 @@
               "RelativeToolTip": "open-api\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T04:00:34.066Z"
+              "WhenOpened": "2026-12-01T04:00:34.066Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "swagger2Client.cs",
               "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger2Client.cs",
               "RelativeDocumentMoniker": "ConsoleClient\\obj\\swagger2Client.cs",
               "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\obj\\swagger2Client.cs",
               "RelativeToolTip": "ConsoleClient\\obj\\swagger2Client.cs",
-              "ViewState": "AgIAAMoAAAAAAAAAAAAswNwAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T03:32:46.961Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\ConsoleClient\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "ConsoleClient\\Properties\\launchSettings.json",
@@ -207,19 +242,8 @@
               "RelativeToolTip": "ConsoleClient\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T03:50:23.705Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Microsoft.NET.TargetFrameworkInference.targets",
-              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
-              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
-              "ViewState": "AgIAAJcAAAAAAAAAAAAewKUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-12-01T00:20:36.739Z"
+              "WhenOpened": "2026-12-01T03:50:23.705Z",
+              "EditorCaption": ""
             }
           ]
         }

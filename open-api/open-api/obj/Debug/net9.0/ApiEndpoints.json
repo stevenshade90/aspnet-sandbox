@@ -31,11 +31,14 @@
     ],
     "Tags": [
       "fruit"
-    ]
+    ],
+    "EndpointName": "GetFruit",
+    "Description": "Fetches a fruit by id or returns a 404 error if no fruit is found",
+    "Summary": "Gets a fruit by its ID"
   },
   {
     "ContainingType": "open_api.Program\u002B\u003C\u003Ec__DisplayClass0_0",
-    "Method": "\u003CMain\u003Eb__3",
+    "Method": "\u003CMain\u003Eb__4",
     "RelativePath": "fruit/{id}",
     "HttpMethod": "POST",
     "IsController": false,

@@ -1,5 +1,5 @@
 {
-  "openapi": "3.0.4",
+  "openapi": "3.0.1",
   "info": {
     "title": "Fruits",
     "description": "An API for interacting with various types of fruit in stock",
@@ -11,10 +11,14 @@
         "tags": [
           "fruit"
         ],
+        "summary": "Gets a fruit by its ID",
+        "description": "Fetches a fruit by id or returns a 404 error if no fruit is found",
+        "operationId": "GetFruit",
         "parameters": [
           {
             "name": "id",
             "in": "path",
+            "description": "The id of the fruit you want",
             "required": true,
             "schema": {
               "type": "string"
@@ -196,13 +200,5 @@
         "additionalProperties": { }
       }
     }
-  },
-  "tags": [
-    {
-      "name": "fruit"
-    },
-    {
-      "name": "open-api"
-    }
-  ]
+  }
 }

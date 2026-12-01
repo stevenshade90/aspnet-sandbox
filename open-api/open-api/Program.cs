@@ -1,4 +1,7 @@
 using System.Collections.Concurrent;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection; 
+using Microsoft.OpenApi.Models;
 
 namespace open_api
 {
@@ -17,7 +20,7 @@ namespace open_api
 
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen(x =>
-                x.SwaggerDoc("v1", new Microsoft.OpenApi.OpenApiInfo()
+                x.SwaggerDoc("v1", new OpenApiInfo() 
                 { 
                     Title = "Fruits",
                     Description = "An API for interacting with various types of fruit in stock",
@@ -41,9 +44,17 @@ namespace open_api
                 _fruit.TryGetValue(id, out Fruit? fruit)
                     ? Results.Ok(fruit)
                     : Results.Problem(statusCode: 404))
+                .WithName("GetFruit")
                 .WithTags("fruit")
                 .Produces<Fruit>()
-                .ProducesProblem(404);
+                .ProducesProblem(404)
+                .WithSummary("Gets a fruit by its ID") // In the SwaggerUI, this will be a description next to the endpoint route
+                .WithDescription("Fetches a fruit by id or returns a 404 error if no fruit is found") // Description right below the endpoint route
+                .WithOpenApi(o =>
+                {
+                    o.Parameters[0].Description = "The id of the fruit you want";
+                    return o;
+                });
 
             app.MapPost("/fruit/{id}", (string id, Fruit fruit) =>
                 _fruit.TryAdd(id, fruit)

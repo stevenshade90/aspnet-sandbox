@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("open-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff726be0087dcca22d278c75b43198964bb1a30a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+18ba9acfe82e6376995b3bb9c8041f9bd5a55136")]
 [assembly: System.Reflection.AssemblyProductAttribute("open-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("open-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

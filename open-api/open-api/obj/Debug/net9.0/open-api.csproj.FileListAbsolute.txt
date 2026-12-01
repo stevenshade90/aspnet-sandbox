@@ -6,6 +6,7 @@ C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\op
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\open-api.runtimeconfig.json
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\open-api.dll
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\open-api.pdb
+C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Microsoft.OpenApi.dll
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\steve\source\repos\aspnet-sandbox\open-api\open-api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll

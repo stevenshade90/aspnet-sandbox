@@ -82,14 +82,10 @@
               "RelativeDocumentMoniker": "open-api\\Program.cs",
               "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\open-api\\open-api\\Program.cs",
               "RelativeToolTip": "open-api\\Program.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAywDgAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAywDAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T00:11:22.518Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
@@ -101,8 +97,7 @@
               "RelativeToolTip": "ConsoleClient\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T02:58:54.826Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T02:58:54.826Z"
             },
             {
               "$type": "Document",
@@ -114,8 +109,7 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
               "ViewState": "AgIAAPYAAAAAAAAAAIA3wAkBAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-12-01T21:15:20.618Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T21:15:20.618Z"
             },
             {
               "$type": "Document",
@@ -127,8 +121,7 @@
               "RelativeToolTip": "open-api\\open-api.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-01T00:20:04.041Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T00:20:04.041Z"
             },
             {
               "$type": "Document",
@@ -140,8 +133,7 @@
               "RelativeToolTip": "ConsoleClient\\ConsoleClient.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-01T02:59:26.706Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T02:59:26.706Z"
             },
             {
               "$type": "Document",
@@ -153,8 +145,7 @@
               "RelativeToolTip": "open-api\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T04:57:17.699Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T04:57:17.699Z"
             },
             {
               "$type": "Document",
@@ -166,8 +157,7 @@
               "RelativeToolTip": "open-api\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T03:50:37.737Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T03:50:37.737Z"
             },
             {
               "$type": "Document",
@@ -179,8 +169,7 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.321\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.TargetFrameworkInference.targets",
               "ViewState": "AgIAAJIAAAAAAAAAAAAMwKUAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-12-01T00:20:36.739Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T00:20:36.739Z"
             },
             {
               "$type": "Document",
@@ -192,8 +181,7 @@
               "RelativeToolTip": "ConsoleClient\\OpenAPIs\\swagger3.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T04:00:55.196Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T04:00:55.196Z"
             },
             {
               "$type": "Document",
@@ -205,8 +193,7 @@
               "RelativeToolTip": "ConsoleClient\\obj\\swagger3Client.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAuwP4BAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T20:08:50.406Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T20:08:50.406Z"
             },
             {
               "$type": "Document",
@@ -218,8 +205,7 @@
               "RelativeToolTip": "open-api\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T04:00:34.066Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T04:00:34.066Z"
             },
             {
               "$type": "Document",
@@ -242,8 +228,7 @@
               "RelativeToolTip": "ConsoleClient\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T03:50:23.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T03:50:23.705Z"
             }
           ]
         }

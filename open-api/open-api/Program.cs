@@ -1,5 +1,6 @@
 using System.Collections.Concurrent;
 using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.DependencyInjection; 
 using Microsoft.OpenApi.Models;
 
@@ -32,9 +33,16 @@ namespace open_api
             app.UseSwagger();
             app.UseSwaggerUI();
 
-            app.MapGet("/name/{name}", (string name) =>
+            app.MapGet("/name/{name}", 
+                [EndpointNameAttribute("GetName")]
+                [EndpointSummaryAttribute("Gets a fruit by key")]
+                [EndpointDescriptionAttribute("Fetches a fruit by key or returns a validation error if no fruit is found")]
+                [ProducesResponseType(typeof(Fruit), 200)]
+                [ProducesResponseType(typeof(HttpValidationProblemDetails), 404, "application/problem+json")]
+                [Tags("fruit")]
+            (string name) =>
                 _fruit.TryGetValue(name, out Fruit? fruit)
-                    ? Results.Ok(fruit)
+                    ? TypedResults.Ok(fruit)
                     : Results.ValidationProblem(new Dictionary<string, string[]>
                     {
                         { "name", new[] { "Fruit with this name does not exist." } }
@@ -43,7 +51,7 @@ namespace open_api
             app.MapGet("/fruit/{id}", (string id) =>
                 _fruit.TryGetValue(id, out Fruit? fruit)
                     ? Results.Ok(fruit)
-                    : Results.Problem(statusCode: 404))
+                    : TypedResults.Problem(statusCode: 404))
                 .WithName("GetFruit")
                 .WithTags("fruit")
                 .Produces<Fruit>()

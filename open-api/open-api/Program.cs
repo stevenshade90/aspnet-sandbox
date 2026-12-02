@@ -1,8 +1,6 @@
-using System.Collections.Concurrent;
-using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Extensions.DependencyInjection; 
 using Microsoft.OpenApi.Models;
+using System.Collections.Concurrent;
 
 namespace open_api
 {

@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("1764a9ba-65fe-4625-aa30-352eb7b38c23")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("entity-framework-core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+120943f8d4d46fc6f719bd299287f700d07981a4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+694ff936b93ed099e541fde2b60fb038130ab1f7")]
 [assembly: System.Reflection.AssemblyProductAttribute("entity-framework-core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("entity-framework-core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

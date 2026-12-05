@@ -1,4 +1,5 @@
 using entities;
+using Microsoft.EntityFrameworkCore;
 
 namespace entity_framework_core
 {
@@ -7,8 +8,8 @@ namespace entity_framework_core
         public static void Main(string[] args)
         {
             WebApplicationBuilder builder = WebApplication.CreateBuilder(args);
-
-
+            var connString = builder.Configuration.GetConnectionString("DefaultConnection");
+            builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(connString));
 
             WebApplication app = builder.Build();
 

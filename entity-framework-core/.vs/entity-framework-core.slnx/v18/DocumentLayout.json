@@ -1,18 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\",
+  "WorkspaceRootPath": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D09A59C1-BC58-438B-AC2C-6B6336A71C4F}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D09A59C1-BC58-438B-AC2C-6B6336A71C4F}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D09A59C1-BC58-438B-AC2C-6B6336A71C4F}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D09A59C1-BC58-438B-AC2C-6B6336A71C4F}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D09A59C1-BC58-438B-AC2C-6B6336A71C4F}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\entity-framework-core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{D09A59C1-BC58-438B-AC2C-6B6336A71C4F}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\entity-framework-core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\entity-framework-core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\entity-framework-core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|c:\\users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A4EB142-7C4B-442C-A6B8-B3CEDB7547FF}|entity-framework-core\\entity-framework-core.csproj|solutionrelative:entity-framework-core\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Entities.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\Entities.cs",
-              "RelativeDocumentMoniker": "entity-framework-core\\Entities.cs",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\Entities.cs",
-              "RelativeToolTip": "entity-framework-core\\Entities.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T20:55:10.355Z",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\appsettings.json",
+              "RelativeDocumentMoniker": "entity-framework-core\\appsettings.json",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\appsettings.json",
+              "RelativeToolTip": "entity-framework-core\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-05T00:53:57.079Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "entity-framework-core",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\entity-framework-core.csproj",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\entity-framework-core.csproj",
               "RelativeDocumentMoniker": "entity-framework-core\\entity-framework-core.csproj",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\entity-framework-core.csproj",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\entity-framework-core.csproj",
               "RelativeToolTip": "entity-framework-core\\entity-framework-core.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-04T20:48:09.207Z",
+              "WhenOpened": "2026-12-05T00:46:11.757Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\Program.cs",
               "RelativeDocumentMoniker": "entity-framework-core\\Program.cs",
-              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core\\entity-framework-core\\Program.cs",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\Program.cs",
               "RelativeToolTip": "entity-framework-core\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T03:43:43.018Z",
+              "WhenOpened": "2026-12-05T00:43:24.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\Entities.cs",
+              "RelativeDocumentMoniker": "entity-framework-core\\Entities.cs",
+              "ToolTip": "C:\\Users\\steve\\source\\repos\\aspnet-sandbox\\entity-framework-core-2\\entity-framework-core\\entity-framework-core\\Entities.cs",
+              "RelativeToolTip": "entity-framework-core\\Entities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T00:43:40.571Z",
               "EditorCaption": ""
             }
           ]
